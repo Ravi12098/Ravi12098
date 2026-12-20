@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Ravinder Saharan
 
-<!--
-**Ravi12098/Ravi12098** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BCA graduate from MGSU University (2026) building my career as a Full Stack Developer. I enjoy turning JavaScript concepts into practical web projects and documenting my learning through GitHub.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Frontend:** HTML, CSS, JavaScript, DOM manipulation, Fetch API
+- **Backend project work:** Node.js, Express, MongoDB, Mongoose
+- **Tools:** Git, GitHub, VS Code, Postman
+- **Currently learning:** React, REST APIs, and Data Structures & Algorithms
+
+## Featured projects
+
+### WanderNest
+A travel-listing web application with authentication, listing management, reviews, Cloudinary image uploads, and Mapbox maps.
+
+**Tech:** Node.js, Express, MongoDB, Mongoose, EJS, Passport, Cloudinary, Mapbox  
+**Repository:** https://github.com/Ravi12098/WanderNest
+
+### JavaScript DSA
+Daily JavaScript problem-solving practice focused on logic building and interview fundamentals.
+
+**Repository:** https://github.com/Ravi12098/JavaScript-DSA
+
+### To-Do List
+A JavaScript task manager with add, delete, and complete/incomplete task states.
+
+**Repository:** https://github.com/Ravi12098/To-Do-List-
+
+### Portfolio Dashboard
+An HTML and CSS portfolio dashboard practice project.
+
+**Repository:** https://github.com/Ravi12098/Portfolio-Dashboard
+
+### Spotify Clone
+An HTML and CSS interface clone built for layout practice.
+
+**Repository:** https://github.com/Ravi12098/Spotify-Clone
+
+## Current focus
+
+- Strengthening JavaScript and CSS fundamentals
+- Learning React
+- Practicing one DSA problem regularly
+- Building portfolio-ready full-stack projects
+
+## Connect
+
+- GitHub: https://github.com/Ravi12098
+- LinkedIn: https://www.linkedin.com/in/ravindersaharan-dev
+
+Open to internships and junior developer opportunities.
