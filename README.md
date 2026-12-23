@@ -16,6 +16,7 @@ A travel-listing web application with authentication, listing management, review
 
 **Tech:** Node.js, Express, MongoDB, Mongoose, EJS, Passport, Cloudinary, Mapbox  
 **Repository:** https://github.com/Ravi12098/WanderNest
+**Live demo:** https://wandernest-portfolio-demo.onrender.com/listings (demo login: `demo` / `demo1234`)
 
 ### JavaScript DSA
 Daily JavaScript problem-solving practice focused on logic building and interview fundamentals.
